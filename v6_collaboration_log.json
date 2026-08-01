@@ -1,0 +1,91 @@
+{
+  "decisions": [
+    {
+      "agent": "product_manager",
+      "decision": "product_spec_created",
+      "rationale": "Connect with fellow readers to share reading lists, discussions, and ratings.",
+      "data": {
+        "features": 5,
+        "user_stories": 5,
+        "must_have": [
+          "Reading List Management",
+          "Book Discussions",
+          "Book Ratings"
+        ]
+      }
+    },
+    {
+      "agent": "architect",
+      "decision": "architecture_created",
+      "rationale": "17 endpoints across 5 files",
+      "data": {
+        "endpoints": 17
+      }
+    },
+    {
+      "agent": "tech_lead",
+      "decision": "constraints_set",
+      "rationale": "The proposed architecture for the Book Club App is generally well-structured and adheres to the FastAPI framework guidelines. However, there are sever",
+      "data": {
+        "critical_issues": 2,
+        "auth_endpoints": 9,
+        "pagination_required": 3
+      }
+    },
+    {
+      "agent": "qa",
+      "decision": "qa_review_complete",
+      "rationale": "QA score: 75/100",
+      "data": {
+        "score": 75,
+        "blockers": [
+          "No endpoint for submitting ratings",
+          "No pagination on GET /reading_lists"
+        ]
+      }
+    },
+    {
+      "agent": "security",
+      "decision": "security_review_complete",
+      "rationale": "Security score: 75/100",
+      "data": {
+        "score": 75
+      }
+    },
+    {
+      "agent": "code_review",
+      "decision": "code_review_complete",
+      "rationale": "Maintainability: 65/100",
+      "data": {
+        "maintainability_score": 65
+      }
+    },
+    {
+      "agent": "performance",
+      "decision": "performance_review_complete",
+      "rationale": "Performance score: 65/100",
+      "data": {
+        "score": 65
+      }
+    },
+    {
+      "agent": "frontend_critic",
+      "decision": "frontend_critic_complete",
+      "rationale": "Design score: 67/100",
+      "data": {
+        "score": 67
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "decision": "pipeline_complete",
+      "rationale": "V6 score: 73/100",
+      "data": {
+        "total_time": 195.69,
+        "can_export": true
+      }
+    }
+  ],
+  "conflicts": [],
+  "shared_context_keys": []
+}
